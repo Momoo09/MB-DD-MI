@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MBËDD MI | Streetwear Dakar</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="entree-activer">
+    <script>try { if (sessionStorage.getItem("mbeddEntree")) document.documentElement.classList.add("deja-vu"); } catch (e) {}</script>
+
+
+    <!-- PAGE D'ENTRÉE -->
+
+    <div class="entree" id="entree">
+
+        <div class="entree-bandes" id="entree-bandes"></div>
+
+        <div class="entree-contenu" id="entree-contenu">
+
+            <!-- Ton logo : mets un fichier "logo.png" dans le dossier images.
+                 Sans logo, le nom s'affiche à la place. -->
+            <div class="entree-logo">
+                <img src="" alt="MBËDD MI" onerror="this.parentElement.classList.add('texte')">
+                <span class="entree-nom">MBËDD MI</span>
+            </div>
+
+            <div class="entree-ligne"><div id="entree-progres"></div></div>
+
+            <p class="entree-texte">MBËDD MI &nbsp;X&nbsp; 221</p>
+
+            <button type="button" class="entree-bouton" id="entree-bouton" disabled>ENTER</button>
+
+        </div>
+
+    </div>
+
+    <!-- BARRE DE NAVIGATION -->
+
+    <header class="header">
+
+        <a href="#accueil" class="logo">MBËDD MI</a>
+
+        <nav class="navigation" id="navigation">
+            <a href="#accueil">ACCUEIL</a>
+            <a href="#collection">COLLECTIONS</a>
+            <a href="#galerie">GALERIE</a>
+            <a href="#histoire">NOTRE HISTOIRE</a>
+            <a href="#infos">INFOS</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <button type="button" class="panier" id="ouvrir-panier">
+            <span>🛒</span> PANIER (<span id="nombre-panier">0</span>)
+        </button>
+
+        <button type="button" class="menu-mobile" id="menu-mobile" aria-label="Ouvrir le menu">
+            ☰
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- ACCUEIL -->
+
+        <section class="hero" id="accueil">
+
+            <div class="hero-content">
+
+                <p class="hero-small">
+                    STREETWEAR · DAKAR · SÉNÉGAL
+                </p>
+
+                <h1>MBËDD MI</h1>
+
+                <p class="hero-description">
+                    NOTRE STYLE. NOTRE IDENTITÉ.
+                </p>
+
+                <a href="#collection" class="bouton">
+                    DÉCOUVRIR NOS COLLECTIONS
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- BANDEAU -->
+
+        <div class="bandeau">
+
+            <div class="bandeau-texte">
+                MBËDD MI · NOUVELLE VISION · STREETWEAR · DAKAR ·
+                MBËDD MI · NOUVELLE VISION · STREETWEAR · DAKAR ·
+            </div>
+
+        </div>
+
+
+        <!-- LANCEMENT : COMPTE À REBOURS -->
+
+        <section class="lancement" id="lancement">
+
+            <p class="petit-titre">PROCHAIN DROP</p>
+
+            <h2>COLLECTION DÉCEMBRE</h2>
+
+            <div class="compte" id="compte">
+                <div><strong id="cr-jours">00</strong><span>JOURS</span></div>
+                <div><strong id="cr-heures">00</strong><span>HEURES</span></div>
+                <div><strong id="cr-minutes">00</strong><span>MIN</span></div>
+                <div><strong id="cr-secondes">00</strong><span>SEC</span></div>
+            </div>
+
+            <p class="lancement-date" id="lancement-date"></p>
+
+            <a href="#" class="bouton" id="lancement-bouton" target="_blank" rel="noopener">
+                ÊTRE PRÉVENU SUR WHATSAPP
+            </a>
+
+        </section>
+
+
+        <!-- COLLECTIONS -->
+
+        <section class="collection" id="collection">
+
+            <div class="section-title">
+
+                <p>EXPLOREZ NOTRE UNIVERS</p>
+
+                <h2>NOS COLLECTIONS</h2>
+
+                <span>
+                    Découvrez les premières pièces de MBËDD MI.
+                </span>
+
+            </div>
+
+
+            <div class="produits">
+
+                <article class="produit">
+
+                    <div class="produit-image">
+
+                        <img src="c:\Users\tv347\Pictures\Screenshots\MM classic.jpeg" alt="T-shirt MBËDD Classique">
+
+                        <span class="statut epuise">ⓘ SOLD OUT</span>
+
+                    </div>
+
+                    <div class="produit-info">
+
+                        <h3>MBËDD CLASSIQUE</h3>
+
+                        <p>Première collection</p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="produit">
+
+                    <div class="produit-image">
+
+                        <img src="c:\Users\tv347\Pictures\Screenshots\MM power.jpeg" alt="T-shirt MBËDD Power">
+
+                        <span class="statut epuise">ⓘ SOLD OUT</span>
+
+                    </div>
+
+                    <div class="produit-info">
+
+                        <h3>MBËDD POWER</h3>
+
+                        <p>Première collection</p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="produit avenir">
+
+                    <div class="annonce">
+
+                        <p>NOUVEAU CHAPITRE</p>
+
+                        <h3>UNE NOUVELLE VISION</h3>
+
+                        <span>BIENTÔT DISPONIBLE</span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="produit avenir">
+
+                    <div class="annonce">
+
+                        <p>NOUVEAU CHAPITRE</p>
+
+                        <h3>UNE NOUVELLE VISION</h3>
+
+                        <span>BIENTÔT DISPONIBLE</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDÉOS -->
+
+        <section class="galerie" id="galerie">
+
+            <div class="section-title">
+                <p>BACKSTAGE</p>
+                <h2>LE SHOOTING</h2>
+                <span>MBËDD MI en images, dans les rues de Dakar.</span>
+            </div>
+
+            <div class="galerie-grille">
+
+                <figure class="galerie-photo grande">
+                    <img src="images/shooting1.jpg" alt="Shooting MBËDD MI 1" loading="lazy" onerror="this.parentElement.classList.add('vide')">
+                </figure>
+
+                <figure class="galerie-photo">
+                    <img src="images/shooting2.jpg" alt="Shooting MBËDD MI 2" loading="lazy" onerror="this.parentElement.classList.add('vide')">
+                </figure>
+
+                <figure class="galerie-photo">
+                    <img src="images/shooting3.jpg" alt="Shooting MBËDD MI 3" loading="lazy" onerror="this.parentElement.classList.add('vide')">
+                </figure>
+
+                <figure class="galerie-photo">
+                    <img src="images/shooting4.jpg" alt="Shooting MBËDD MI 4" loading="lazy" onerror="this.parentElement.classList.add('vide')">
+                </figure>
+
+                <figure class="galerie-photo">
+                    <img src="images/shooting5.jpg" alt="Shooting MBËDD MI 5" loading="lazy" onerror="this.parentElement.classList.add('vide')">
+                </figure>
+            </div>
+
+        </section>
+
+
+        <section class="apropos" id="histoire">
+
+            <!-- INTRODUCTION + LOGO / PHOTO -->
+            <div class="apropos-intro">
+
+                <div class="apropos-texte">
+                    <p class="petit-titre">QUI SOMMES-NOUS ?</p>
+                    <h2>PLUS QU’UNE MARQUE.</h2>
+
+                    <p>MBËDD MI est bien plus qu’une marque de vêtements. C’est un univers, une identité et une manière de s’exprimer à travers le style.</p>
+                    <p>Née d’une passion pour la mode, le streetwear et l’entrepreneuriat, MBËDD MI représente une vision dans laquelle chaque vêtement raconte quelque chose, chaque création porte une identité et chaque détail a son importance.</p>
+                    <p>Nous croyons que les vêtements ne servent pas uniquement à s’habiller. Ils permettent de s’affirmer, de montrer sa personnalité et de faire entendre sa voix sans forcément prononcer un seul mot.</p>
+                    <p>Inspirée par la rue, la culture et l’énergie de la jeunesse africaine, MBËDD MI souhaite proposer un univers qui rassemble créativité, authenticité et caractère.</p>
+                    <p>Notre ambition est de construire une marque qui nous ressemble, qui représente notre génération et qui donne une nouvelle dimension au streetwear africain.</p>
+                    <p class="signature">MBËDD MI, c’est une identité que l’on porte, une histoire que l’on représente et une vision que l’on construit.</p>
+                </div>
+
+                <!-- Mets ton logo ou ta photo ici : images/marque.png -->
+                <div class="apropos-visuel">
+                    <img src="c:\Users\tv347\Pictures\Screenshots\Logo MM.jpeg" alt="MBËDD MI" onerror="this.parentElement.classList.add('vide')">
+                    <span class="logo-secours">MBËDD MI</span>
+                </div>
+
+            </div>
+
+
+            <!-- HISTOIRE -->
+            <div class="apropos-bloc">
+                <div class="apropos-bloc-titre">
+                    <span>01</span>
+                    <h3>NOTRE HISTOIRE</h3>
+                </div>
+                <div class="apropos-bloc-texte">
+                    <p class="accroche">Derrière MBËDD MI se trouve une passion devenue un projet : celle de créer, d’entreprendre et de donner vie à une idée.</p>
+                    <p>L’histoire commence avec Mouhamadou Diongue, animé par un intérêt particulier pour la mode, les marques de vêtements et le monde de l’entrepreneuriat.</p>
+                    <p>Au départ, il ne s’agissait que d’une idée, d’une envie de créer quelque chose de différent et de construire un projet qui porterait sa propre identité.</p>
+                    <p>Avec le temps, cette passion a pris une autre dimension. L’envie de ne pas simplement porter des marques, mais d’en créer une. L’envie de développer un univers, de proposer des créations et de bâtir quelque chose qui pourrait grandir au fil des années.</p>
+                    <p>C’est ainsi qu’est née MBËDD MI.</p>
+                    <p>Comme tout projet qui commence, le chemin n’a pas toujours été simple. Il y a eu des idées, des essais, des apprentissages, des moments de doute, mais surtout une volonté de continuer à avancer.</p>
+                    <p>Chaque étape a contribué à construire l’identité de la marque et à renforcer cette conviction : les grands projets commencent souvent par une simple idée et beaucoup de détermination.</p>
+                    <p>Aujourd’hui, MBËDD MI représente cette volonté de transformer une passion en une véritable marque, avec une histoire, des valeurs et une ambition.</p>
+                    <p class="signature">Ce n’est pas seulement une histoire de vêtements. C’est l’histoire d’une passion, d’un rêve et d’une construction.</p>
+                </div>
+            </div>
+
+
+            <!-- VISION -->
+            <div class="apropos-bloc">
+                <div class="apropos-bloc-titre">
+                    <span>02</span>
+                    <h3>NOTRE VISION</h3>
+                </div>
+                <div class="apropos-bloc-texte">
+                    <p class="accroche">Nous avons une ambition claire : devenir une référence du streetwear africain.</p>
+                    <p>Nous voulons participer à une nouvelle manière de représenter la mode africaine, en créant des vêtements qui célèbrent notre culture, notre identité et l’expression de la jeunesse.</p>
+                    <p>Notre vision ne se limite pas à proposer des collections. Nous souhaitons construire un univers reconnaissable, développer une communauté autour de nos valeurs et faire de MBËDD MI une marque qui traverse les frontières.</p>
+                    <p>Nous croyons en une mode qui a du sens, qui raconte une histoire et qui permet à chacun d’affirmer qui il est.</p>
+                    <p>Chaque nouvelle création sera une occasion d’aller plus loin, d’explorer de nouvelles idées et de faire évoluer notre identité.</p>
+                    <p class="signature">Nous avançons avec une conviction : construire aujourd’hui une marque qui aura une place demain.</p>
+                </div>
+            </div>
+
+
+            <!-- VALEURS -->
+            <div class="valeurs">
+                <p class="petit-titre">CE QUI NOUS GUIDE</p>
+                <h3>NOS VALEURS</h3>
+                <div class="valeurs-grille">
+                <div class="valeur">
+                    <span>01</span>
+                    <h4>L’IDENTITÉ</h4>
+                    <p>Rester fidèle à nos origines, à notre culture et à ce qui fait notre différence.</p>
+                </div>
+                <div class="valeur">
+                    <span>02</span>
+                    <h4>L’AUTHENTICITÉ</h4>
+                    <p>Créer un univers qui nous ressemble, sans chercher à être une copie de quelqu’un d’autre.</p>
+                </div>
+                <div class="valeur">
+                    <span>03</span>
+                    <h4>LA CRÉATIVITÉ</h4>
+                    <p>Oser imaginer, expérimenter et proposer une vision différente du streetwear.</p>
+                </div>
+                <div class="valeur">
+                    <span>04</span>
+                    <h4>L’AMBITION</h4>
+                    <p>Voir plus loin que le présent et travailler chaque jour à faire grandir le projet.</p>
+                </div>
+                <div class="valeur">
+                    <span>05</span>
+                    <h4>LA PERSÉVÉRANCE</h4>
+                    <p>Comprendre que chaque grande réalisation demande du temps, du travail et de la détermination.</p>
+                </div>
+                </div>
+            </div>
+
+
+            <!-- PHILOSOPHIE -->
+            <div class="philosophie">
+                <p class="petit-titre">NOTRE PHILOSOPHIE</p>
+                <blockquote>Pour nous, la rue est bien plus qu’un espace. C’est un lieu d’apprentissage, de rencontres, d’expression et d’inspiration.</blockquote>
+                <p>C’est là que naissent certaines idées, que se construisent les personnalités et que chacun apprend à trouver sa propre voie.</p>
+                <p>MBËDD MI s’inspire de cet état d’esprit : celui d’une jeunesse ambitieuse, créative et déterminée à écrire sa propre histoire.</p>
+                <p>Nous ne voulons pas simplement suivre une tendance. Nous voulons construire un mouvement, développer une identité et laisser une empreinte.</p>
+                <strong>MBËDD MI. La Rue. Notre identité. Notre histoire.</strong>
+            </div>
+
+        </section>
+
+
+        <!-- INFOS : COMMENT COMMANDER -->
+
+        <section class="infos" id="infos">
+
+            <div class="section-title">
+                <p>SIMPLE ET RAPIDE</p>
+                <h2>COMMENT COMMANDER ?</h2>
+                <span>Tout se passe directement sur WhatsApp.</span>
+            </div>
+
+            <div class="infos-grille">
+
+                <div class="info">
+                    <span>01</span>
+                    <h3>CHOISIS TA PIÈCE</h3>
+                    <p>Parcours la collection et choisis ta taille.</p>
+                </div>
+
+                <div class="info">
+                    <span>02</span>
+                    <h3>COMMANDE EN UN CLIC</h3>
+                    <p>Ajoute au panier, remplis tes informations et envoie ta commande sur WhatsApp.</p>
+                </div>
+
+                <div class="info">
+                    <span>03</span>
+                    <h3>LIVRAISON</h3>
+                    <p>Les frais et les délais de livraison te sont confirmés sur WhatsApp, selon ton adresse.</p>
+                </div>
+
+                <div class="info">
+                    <span>04</span>
+                    <h3>PAIEMENT</h3>
+                    <p>Le prix, la disponibilité et le moyen de paiement te sont confirmés sur WhatsApp avant toute validation.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact" id="contact">
+
+            <p class="petit-titre">RESTONS CONNECTÉS</p>
+
+            <h2>UNE QUESTION ?</h2>
+
+            <p>
+                Contactez directement MBËDD MI sur WhatsApp.
+            </p>
+
+            <a href="https://wa.me/221785221980"
+               target="_blank"
+               rel="noopener"
+               class="bouton">
+                CONTACTER SUR WHATSAPP
+            </a>
+
+            <div class="reseaux">
+
+                <a href="https://www.instagram.com/mbedd_mi221/?__pwa=1#" target="_blank" rel="noopener">
+                    INSTAGRAM
+                </a>
+
+                <a href="https://www.tiktok.com/@mbeddmi1?_r=1&_t=ZS-9C3jR2wD8Rm" target="_blank" rel="noopener">
+                    TIKTOK
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PANIER LATÉRAL -->
+
+    <div class="panier-overlay" id="panier-overlay" aria-hidden="true">
+
+        <aside class="panier-fenetre"
+               role="dialog"
+               aria-modal="true"
+               aria-labelledby="titre-panier">
+
+            <!-- EN-TÊTE -->
+
+            <div class="panier-entete">
+
+                <div>
+                    <p class="panier-petit-titre">VOTRE SÉLECTION</p>
+                    <h2 id="titre-panier">MON PANIER</h2>
+                </div>
+
+                <button type="button"
+                        id="fermer-panier"
+                        aria-label="Fermer le panier">
+                    ✕
+                </button>
+
+            </div>
+
+
+            <!-- ARTICLES -->
+
+            <div class="panier-contenu" id="contenu-panier">
+
+                <div class="panier-vide">
+
+                    <span>🛒</span>
+
+                    <p>Votre panier est actuellement vide.</p>
+
+                    <a href="#collection" id="continuer-shopping">
+                        DÉCOUVRIR NOS COLLECTIONS
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATIONS CLIENT -->
+
+            <form id="formulaire-commande" class="formulaire-commande">
+
+                <h3>VOS INFORMATIONS</h3>
+
+                <div class="champ-formulaire">
+
+                    <label for="nom-client">Nom complet</label>
+
+                    <input type="text"
+                           id="nom-client"
+                           name="nom"
+                           placeholder="Votre nom"
+                           autocomplete="name"
+                           required>
+
+                </div>
+
+                <div class="champ-formulaire">
+
+                    <label for="telephone-client">Téléphone</label>
+
+                    <input type="tel"
+                           id="telephone-client"
+                           name="telephone"
+                           placeholder="Votre numéro"
+                           autocomplete="tel"
+                           required>
+
+                </div>
+
+                <div class="champ-formulaire">
+
+                    <label for="adresse-client">Adresse de livraison</label>
+
+                    <textarea id="adresse-client"
+                              name="adresse"
+                              placeholder="Votre quartier et votre adresse"
+                              rows="3"
+                              autocomplete="street-address"
+                              required></textarea>
+
+                </div>
+
+            </form>
+
+
+            <!-- TOTAL ET COMMANDE -->
+
+            <div class="panier-bas">
+
+                <div class="panier-total">
+
+                    <span>TOTAL</span>
+
+                    <strong id="total-panier">À confirmer</strong>
+
+                </div>
+
+                <button type="button"
+                        id="commander-whatsapp"
+                        disabled>
+                    COMMANDER SUR WHATSAPP
+                </button>
+
+                <p>
+                    Les prix et disponibilités seront confirmés
+                    directement sur WhatsApp.
+                </p>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+
+    <!-- PIED DE PAGE -->
+
+    <footer>
+
+        <a href="#accueil" class="footer-logo">MBËDD MI</a>
+
+        <p>DAKAR · SÉNÉGAL</p>
+
+        <p>© 2027 MBËDD MI — TOUS DROITS RÉSERVÉS.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
