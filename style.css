@@ -1,0 +1,1437 @@
+/* =========================
+   CONFIGURATION GÉNÉRALE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #111;
+    color: white;
+}
+
+body.panier-ouvert {
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    background: #080808;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    border-bottom: 1px solid #292929;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a,
+.panier {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.navigation a:hover,
+.panier:hover {
+    color: #aaa;
+}
+
+.panier {
+    background: transparent;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+.menu-mobile {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   ACCUEIL
+========================= */
+
+.hero {
+    min-height: 85vh;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("images/accueil.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-small {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 9vw, 100px);
+    font-weight: 800;
+    letter-spacing: 8px;
+}
+
+.hero-description {
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin: 20px 0 35px;
+}
+
+
+/* =========================
+   BOUTONS
+========================= */
+
+.bouton {
+    display: inline-block;
+    border: 1px solid white;
+    color: white;
+    padding: 16px 25px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background: white;
+    color: black;
+}
+
+
+/* =========================
+   BANDEAU DÉFILANT
+========================= */
+
+.bandeau {
+    overflow: hidden;
+    white-space: nowrap;
+    background: white;
+    color: black;
+    padding: 17px 0;
+}
+
+.bandeau-texte {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    animation: defilement 25s linear infinite;
+}
+
+@keyframes defilement {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* =========================
+   TITRES
+========================= */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title p,
+.petit-titre {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section-title span {
+    color: #aaa;
+    font-size: 12px;
+}
+
+
+/* =========================
+   COLLECTIONS
+========================= */
+
+.collection {
+    background: #111;
+    padding: 100px 6%;
+}
+
+.produits {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.produit {
+    min-width: 0;
+}
+
+.produit-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #252525;
+    overflow: hidden;
+}
+
+.produit-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.produit-image:hover img {
+    transform: scale(1.05);
+}
+
+.statut {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 9px 12px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.epuise {
+    background: white;
+    color: black;
+}
+
+.produit-info h3 {
+    font-size: 13px;
+    margin-top: 18px;
+    letter-spacing: 1px;
+}
+
+.produit-info p {
+    color: #999;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+
+/* =========================
+   COLLECTION DÉCEMBRE
+========================= */
+
+.avenir {
+    aspect-ratio: 3 / 4;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("images/decembre.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.annonce p {
+    color: #ccc;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.annonce h3 {
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.annonce span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    border: 1px solid white;
+    padding: 10px 12px;
+    display: inline-block;
+}
+
+
+/* =========================
+   VIDÉOS
+========================= */
+
+.videos {
+    padding: 100px 6%;
+    background: #080808;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.video-card video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #222;
+    display: block;
+}
+
+.video-card h3 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   HISTOIRE ET VISION
+========================= */
+
+.histoire,
+.vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 8%;
+}
+
+.histoire-image img,
+.vision-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    display: block;
+}
+
+.histoire-texte h2,
+.vision-texte h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.histoire-texte > p:not(.petit-titre),
+.vision-texte > p:not(.petit-titre) {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   PANIER : FOND
+========================= */
+
+.panier-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.75);
+
+    display: flex;
+    justify-content: flex-end;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.panier-overlay.actif {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+
+/* =========================
+   PANIER : FENÊTRE
+========================= */
+
+.panier-fenetre {
+    width: 480px;
+    max-width: 100%;
+    height: 100%;
+    background: #111;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 30px;
+    overflow-y: auto;
+
+    border-left: 1px solid #333;
+
+    transform: translateX(100%);
+    transition: transform 0.35s ease;
+}
+
+.panier-overlay.actif .panier-fenetre {
+    transform: translateX(0);
+}
+
+
+/* =========================
+   PANIER : EN-TÊTE
+========================= */
+
+.panier-entete {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 25px;
+    border-bottom: 1px solid #333;
+}
+
+.panier-petit-titre {
+    color: #999;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.panier-entete h2 {
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+#fermer-panier {
+    width: 38px;
+    height: 38px;
+    background: #222;
+    border: 1px solid #444;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#fermer-panier:hover {
+    background: white;
+    color: black;
+}
+
+
+/* =========================
+   PANIER : CONTENU
+========================= */
+
+.panier-contenu {
+    flex: 1;
+    padding: 25px 0;
+    overflow-y: auto;
+}
+
+.panier-vide {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+}
+
+.panier-vide span {
+    font-size: 35px;
+}
+
+.panier-vide p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.panier-vide a {
+    border: 1px solid white;
+    padding: 12px 15px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.panier-vide a:hover {
+    background: white;
+    color: black;
+}
+
+
+/* =========================
+   ARTICLE DANS LE PANIER
+========================= */
+
+.article-panier {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #333;
+}
+
+.image-panier {
+    width: 95px;
+    height: 115px;
+    object-fit: cover;
+    background: #252525;
+    flex-shrink: 0;
+}
+
+.infos-panier {
+    flex: 1;
+    min-width: 0;
+}
+
+.infos-panier h3 {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.infos-panier p {
+    font-size: 11px;
+    color: #aaa;
+    margin-bottom: 12px;
+}
+
+.infos-panier label {
+    display: block;
+    color: #aaa;
+    font-size: 10px;
+    margin-bottom: 6px;
+}
+
+.taille-panier {
+    width: 100%;
+    max-width: 150px;
+    padding: 9px;
+    background: #202020;
+    color: white;
+    border: 1px solid #444;
+    margin-bottom: 12px;
+    font-family: inherit;
+}
+
+.quantites {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 12px;
+}
+
+.quantites button {
+    width: 28px;
+    height: 28px;
+    background: #222;
+    border: 1px solid #555;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.quantites button:hover {
+    background: white;
+    color: black;
+}
+
+.quantites span {
+    font-size: 12px;
+}
+
+.supprimer {
+    background: transparent;
+    color: #aaa;
+    border: none;
+    text-decoration: underline;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   FORMULAIRE CLIENT
+========================= */
+
+.formulaire-commande {
+    border-top: 1px solid #333;
+    padding: 25px 0;
+}
+
+.formulaire-commande h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.champ-formulaire {
+    margin-bottom: 15px;
+}
+
+.champ-formulaire label {
+    display: block;
+    color: #bbb;
+    font-size: 10px;
+    margin-bottom: 8px;
+}
+
+.champ-formulaire input,
+.champ-formulaire textarea {
+    width: 100%;
+    padding: 13px;
+    background: #1d1d1d;
+    color: white;
+    border: 1px solid #444;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    resize: vertical;
+}
+
+.champ-formulaire input:focus,
+.champ-formulaire textarea:focus {
+    border-color: white;
+}
+
+.champ-formulaire input::placeholder,
+.champ-formulaire textarea::placeholder {
+    color: #777;
+}
+
+
+/* =========================
+   TOTAL ET WHATSAPP
+========================= */
+
+.panier-bas {
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    margin-top: auto;
+}
+
+.panier-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.panier-total span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa;
+}
+
+.panier-total strong {
+    font-size: 15px;
+}
+
+#commander-whatsapp {
+    width: 100%;
+    padding: 17px 12px;
+    background: white;
+    color: black;
+    border: none;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#commander-whatsapp:hover:not(:disabled) {
+    background: #ccc;
+}
+
+#commander-whatsapp:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.panier-bas > p {
+    color: #888;
+    font-size: 9px;
+    line-height: 1.7;
+    text-align: center;
+    margin-top: 14px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contact > p:not(.petit-titre) {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.reseaux {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.reseaux a {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.reseaux a:hover {
+    color: #aaa;
+}
+
+
+/* =========================
+   PIED DE PAGE
+========================= */
+
+footer {
+    text-align: center;
+    background: #050505;
+    padding: 45px 20px;
+    border-top: 1px solid #292929;
+}
+
+.footer-logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+footer p {
+    font-size: 10px;
+    color: #888;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .produits {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 12px;
+    }
+
+    .histoire,
+    .vision {
+        gap: 30px;
+        padding: 70px 6%;
+    }
+
+    .histoire-image img,
+    .vision-image img {
+        height: 350px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .navigation a {
+        font-size: 9px;
+    }
+
+    .panier {
+        font-size: 9px;
+        padding: 10px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero h1 {
+        letter-spacing: 4px;
+    }
+
+    .hero-description {
+        font-size: 11px;
+    }
+
+    .collection,
+    .videos {
+        padding: 70px 5%;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+    }
+
+    .produit-info h3 {
+        font-size: 11px;
+    }
+
+    .annonce h3 {
+        font-size: 15px;
+    }
+
+    .histoire,
+    .vision {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+        gap: 30px;
+    }
+
+    .histoire-image img,
+    .vision-image img {
+        height: 350px;
+    }
+
+    .histoire-texte h2,
+    .vision-texte h2 {
+        font-size: 27px;
+    }
+
+    .vision-image {
+        order: -1;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reseaux {
+        gap: 20px;
+    }
+
+    .panier-fenetre {
+        width: 100%;
+        padding: 22px 18px;
+    }
+
+}
+
+/* =========================
+   CHOIX DE TAILLE ET BOUTON PRODUIT
+========================= */
+
+.choix-taille,
+.ajouter-panier {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.choix-taille {
+    background: #202020;
+    color: white;
+    border: 1px solid #444;
+}
+
+.ajouter-panier {
+    background: white;
+    color: black;
+    border: none;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* Les articles restent visibles au-dessus du formulaire */
+.panier-contenu {
+    flex: 1 0 auto;
+    overflow: visible;
+}
+
+.epuise {
+    border: 1px solid black;
+    border-radius: 30px;
+}
+
+
+/* =========================
+   GALERIE SHOOTING
+========================= */
+
+.galerie { padding: 100px 6%; background: #080808; }
+
+.galerie-grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.galerie-photo {
+    aspect-ratio: 3 / 4;
+    background: #252525;
+    overflow: hidden;
+}
+
+.galerie-photo.grande { grid-row: span 2; aspect-ratio: auto; }
+
+.galerie-photo img {
+    width: 100%; height: 100%;
+    object-fit: cover; display: block;
+    transition: transform 0.5s;
+}
+
+.galerie-photo:hover img { transform: scale(1.05); }
+.galerie-photo.vide img { display: none; }
+
+
+/* =========================
+   MARQUE (UNE IMAGE + TEXTE)
+========================= */
+
+.marque-image { position: relative; height: 70vh; min-height: 420px; }
+
+.marque-image img {
+    width: 100%; height: 100%;
+    object-fit: cover; display: block;
+    background: #252525;
+}
+
+.marque-image::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.75));
+}
+
+.marque-titre {
+    position: absolute; z-index: 1;
+    left: 8%; right: 8%; bottom: 50px;
+}
+
+.marque-titre h2 {
+    font-size: clamp(30px, 6vw, 60px);
+    letter-spacing: 3px; line-height: 1.2;
+}
+
+.marque-titre .petit-titre { color: #ddd; }
+
+.marque-texte {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 80px 8%;
+    background: #111;
+}
+
+.marque-texte h3 {
+    font-size: 12px; letter-spacing: 3px;
+    color: #aaa; margin-bottom: 20px;
+}
+
+.marque-texte p {
+    color: #ddd; font-size: 14px;
+    line-height: 2; margin-bottom: 16px;
+}
+
+.marque-texte .signature {
+    color: white; font-weight: 800;
+    letter-spacing: 3px; margin-top: 25px;
+}
+
+@media (max-width: 900px) {
+    .galerie-grille { grid-template-columns: repeat(2, 1fr); }
+    .marque-texte { grid-template-columns: 1fr; gap: 40px; padding: 60px 6%; }
+}
+
+@media (max-width: 600px) {
+    .galerie { padding: 70px 5%; }
+    .marque-image { height: 60vh; }
+    .marque-titre { left: 6%; right: 6%; bottom: 30px; }
+}
+
+
+/* =========================
+   À PROPOS (QUI SOMMES-NOUS)
+========================= */
+
+.apropos { background: #0a0a0a; }
+
+.apropos p { color: #ccc; font-size: 14px; line-height: 2; margin-bottom: 18px; }
+
+.apropos .signature { color: white; font-weight: 700; }
+
+/* Introduction : texte à gauche, logo / photo à droite */
+.apropos-intro {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+    padding: 110px 8% 90px;
+    background: radial-gradient(circle at 80% 40%, #1c1c1c 0%, #0a0a0a 65%);
+}
+
+.apropos-texte h2 {
+    font-size: clamp(34px, 5vw, 58px);
+    letter-spacing: 3px;
+    line-height: 1.15;
+    margin-bottom: 35px;
+}
+
+.apropos-texte { max-width: 560px; }
+
+.apropos-visuel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 420px;
+}
+
+.apropos-visuel img {
+    max-width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+    display: block;
+}
+
+.apropos-visuel .logo-secours {
+    display: none;
+    font-size: clamp(40px, 7vw, 90px);
+    font-weight: 800;
+    letter-spacing: 6px;
+    color: transparent;
+    -webkit-text-stroke: 1px #666;
+    text-align: center;
+}
+
+.apropos-visuel.vide img { display: none; }
+.apropos-visuel.vide .logo-secours { display: block; }
+
+/* Blocs Histoire et Vision */
+.apropos-bloc {
+    display: grid;
+    grid-template-columns: 0.8fr 1.4fr;
+    gap: 60px;
+    padding: 80px 8%;
+    border-top: 1px solid #262626;
+}
+
+.apropos-bloc-titre { position: sticky; top: 30px; align-self: start; }
+
+.apropos-bloc-titre span {
+    display: block;
+    font-size: 70px;
+    font-weight: 800;
+    color: transparent;
+    -webkit-text-stroke: 1px #555;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.apropos-bloc-titre h3 { font-size: 22px; letter-spacing: 3px; }
+
+.apropos-bloc-texte { max-width: 680px; }
+
+.apropos-bloc-texte .accroche {
+    color: white;
+    font-size: 19px;
+    line-height: 1.7;
+    font-weight: 600;
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border-left: 3px solid white;
+}
+
+/* Valeurs */
+.valeurs {
+    padding: 90px 8%;
+    border-top: 1px solid #262626;
+    text-align: center;
+}
+
+.valeurs h3 { font-size: 32px; letter-spacing: 3px; margin-bottom: 50px; }
+
+.valeurs-grille {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+    text-align: left;
+}
+
+.valeur {
+    border: 1px solid #333;
+    padding: 28px 22px;
+    transition: 0.3s;
+}
+
+.valeur:hover { border-color: white; background: #141414; }
+
+.valeur span { color: #666; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+
+.valeur h4 { font-size: 13px; letter-spacing: 2px; margin: 18px 0 14px; }
+
+.valeur p { font-size: 12px; line-height: 1.8; margin: 0; color: #aaa; }
+
+/* Philosophie */
+.philosophie {
+    padding: 100px 8%;
+    border-top: 1px solid #262626;
+    text-align: center;
+    background: #111;
+}
+
+.philosophie blockquote {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    font-size: clamp(22px, 3.5vw, 36px);
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.philosophie p { max-width: 650px; margin-left: auto; margin-right: auto; }
+
+.philosophie strong {
+    display: block;
+    margin-top: 45px;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+@media (max-width: 1100px) {
+    .valeurs-grille { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+    .apropos-intro { grid-template-columns: 1fr; padding: 70px 6%; }
+    .apropos-visuel { order: -1; min-height: 240px; }
+    .apropos-visuel img { max-height: 300px; }
+    .apropos-bloc { grid-template-columns: 1fr; gap: 30px; padding: 60px 6%; }
+    .apropos-bloc-titre { position: static; }
+    .valeurs, .philosophie { padding: 70px 6%; }
+}
+
+@media (max-width: 500px) {
+    .valeurs-grille { grid-template-columns: 1fr; }
+}
+
+
+/* =========================
+   PAGE D'ENTRÉE (CHARGEMENT)
+========================= */
+
+body.entree-active { overflow: hidden; }
+
+.entree {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.entree-bandes { position: absolute; inset: 0; display: flex; }
+
+.entree-bandes > div {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background: #000;
+    transition: transform 0.9s cubic-bezier(0.77, 0, 0.18, 1);
+}
+
+/* Fond noir avec un halo au centre (change les couleurs ici) */
+.entree-photo {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100vw;
+    background: radial-gradient(circle at 50% 45%, #1a1b20 0%, #070708 55%, #000 100%);
+}
+
+.entree-contenu {
+    position: relative;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: opacity 0.4s ease, transform 0.6s ease;
+}
+
+.entree-logo { margin-bottom: 40px; animation: respire 3s ease-in-out infinite; }
+
+.entree-logo img {
+    display: block;
+    width: clamp(120px, 30vw, 200px);
+    filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.45));
+}
+
+.entree-nom {
+    display: none;
+    font-size: clamp(34px, 9vw, 64px);
+    font-weight: 800;
+    letter-spacing: clamp(4px, 1.2vw, 10px);
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.55);
+}
+
+.entree-logo.texte img { display: none; }
+.entree-logo.texte .entree-nom { display: block; }
+
+/* La ligne de chargement */
+.entree-ligne {
+    width: 240px;
+    max-width: 70vw;
+    height: 1px;
+    background: #2a2a2d;
+    overflow: hidden;
+}
+
+#entree-progres { height: 100%; width: 0; background: #cfcfcf; }
+
+.entree-texte {
+    margin-top: 28px;
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: 10px;
+    color: #c8c8c8;
+}
+
+/* Le bouton apparaît quand le chargement est fini */
+.entree-bouton {
+    margin-top: 45px;
+    padding: 16px 50px;
+    background: transparent;
+    color: white;
+    border: 1px solid #777;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.6s ease, background 0.3s, color 0.3s;
+}
+
+.entree.pret .entree-bouton { opacity: 1; pointer-events: auto; }
+.entree-bouton:hover { background: white; color: black; }
+
+@keyframes respire {
+    0%, 100% { opacity: 0.85; }
+    50%      { opacity: 1; }
+}
+
+/* Ouverture : le texte disparaît, puis les bandes montent une par une */
+.entree.ouverture .entree-contenu { opacity: 0; transform: scale(1.08); pointer-events: none; }
+.entree.ouverture .entree-bandes > div { transform: translateY(-101%); }
+
+@media (max-width: 600px) {
+    .entree-texte { letter-spacing: 7px; font-size: 12px; }
+}
+
+
+/* =========================
+   LANCEMENT : COMPTE À REBOURS
+========================= */
+
+.lancement {
+    padding: 90px 6%;
+    text-align: center;
+    background: radial-gradient(circle at 50% 0%, #1b1b1f 0%, #0a0a0a 70%);
+    border-top: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+}
+
+.lancement h2 {
+    font-size: clamp(28px, 5vw, 46px);
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+}
+
+.compte {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 30px;
+}
+
+.compte div {
+    min-width: 90px;
+    padding: 20px 10px;
+    border: 1px solid #333;
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.compte strong {
+    display: block;
+    font-size: clamp(30px, 6vw, 48px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 2px;
+}
+
+.compte span { display: block; margin-top: 8px; font-size: 9px; letter-spacing: 3px; color: #888; }
+
+.lancement-date { color: #aaa; font-size: 12px; letter-spacing: 3px; margin-bottom: 35px; }
+
+.lancement.ouvert .compte { display: none; }
+
+@media (max-width: 500px) {
+    .compte { gap: 8px; }
+    .compte div { min-width: 0; flex: 1; padding: 16px 4px; }
+}
+
+
+/* Page d'entrée déjà vue pendant cette visite : on ne la remontre pas */
+html.deja-vu .entree { display: none !important; }
+html.deja-vu body.entree-active { overflow: auto; }
+
+
+/* =========================
+   INFOS : COMMENT COMMANDER
+========================= */
+
+.infos {
+    padding: 100px 6%;
+    background: #0a0a0a;
+    border-top: 1px solid #262626;
+}
+
+.infos-grille {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.info {
+    border: 1px solid #2e2e2e;
+    padding: 32px 24px;
+    transition: 0.3s;
+}
+
+.info:hover { border-color: white; background: #141414; }
+
+.info span {
+    display: block;
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1;
+    color: transparent;
+    -webkit-text-stroke: 1px #666;
+    margin-bottom: 22px;
+}
+
+.info h3 { font-size: 13px; letter-spacing: 2px; margin-bottom: 14px; }
+
+.info p { color: #aaa; font-size: 13px; line-height: 1.9; }
+
+@media (max-width: 1000px) {
+    .infos-grille { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+    .infos { padding: 70px 5%; }
+    .infos-grille { grid-template-columns: 1fr; }
+}
